@@ -12,7 +12,7 @@ import {
   TableObject,
   TextObject,
 } from '../types/h5ive';
-import { evaluateMathExpression } from '../utils/mathEval';
+import { evaluateMathExpression } from './mathEval';
 
 const imageCache = new Map<string, HTMLImageElement>();
 
